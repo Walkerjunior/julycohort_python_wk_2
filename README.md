@@ -1,0 +1,2 @@
+# julycohort_python_wk_2
+Week_2_list_assignment
